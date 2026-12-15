@@ -1,4 +1,4 @@
-# mariasol
+# council-position-mapping
 
 **A tool for European legislative negotiation. It reads the documents a Council
 working party actually circulates and maps where the twenty-seven member states
